@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Проценты и показательные функции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Логарифмы и показательные функции</h1>
+
+<p class="desc">
+Этот раздел показывает, почему даже небольшой процент (например, 2% в месяц)
+даёт большой рост со временем.
+</p>
+
+<div class="calculator">
+    <label>Начальная сумма (₽):</label>
+    <input type="number" id="startMoney" value="100000">
+
+    <label>Процент в месяц (%):</label>
+    <input type="number" id="percent" value="2">
+
+    <label>Срок (месяцы):</label>
+    <input type="number" id="months" value="12">
+
+    <button onclick="calculate()">Рассчитать</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<canvas id="graph" width="500" height="400"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>

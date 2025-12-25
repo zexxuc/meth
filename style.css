@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.desc {
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+.calculator {
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 8px;
+    width: 100%;
+    cursor: pointer;
+}
+
+canvas {
+    background: white;
+    border: 1px solid black;
+    margin-top: 20px;
+}
